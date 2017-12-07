@@ -3,6 +3,6 @@ This is currently a test wiki to explore publish a navigable LDM data dictionary
 # What is the TruSet logical data model?
 
 ## Contents
-1. Entity Relationships
+1. [Entity Relationships](https://github.com/tidhill/TruSet-LDM/wiki/Test-Entity-Relationship-Diagram)
 2. Entity Definitions
 3. Field Definitions
